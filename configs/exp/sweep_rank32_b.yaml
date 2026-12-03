@@ -1,0 +1,7 @@
+# Phase 3 sweep, stage 1: LoRA rank 32 (alpha 64) on the chosen input (B). Compare with exp_b_depth (rank 16).
+base: b_depth.yaml
+run_name: exp_b_r32
+
+lora:
+  r: 32
+  alpha: 64

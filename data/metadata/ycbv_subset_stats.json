@@ -1,0 +1,14 @@
+{
+  "frames": 900,
+  "videos": 12,
+  "mask_overlap_pixels_excluded": 2025871,
+  "instances": 4125,
+  "objects_per_frame": {
+    "3": 150,
+    "4": 225,
+    "5": 375,
+    "6": 150
+  },
+  "distinct_intrinsics": 12,
+  "split": "all frames are cross-dataset test; split unit = video (BOP test scene id)"
+}

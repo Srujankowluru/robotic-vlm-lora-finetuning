@@ -1,0 +1,40 @@
+# Qwen3-VL-4B-Instruct, NF4 4-bit base + LoRA (QLoRA) on the language model. Primary V2 model.
+base: ocid.yaml
+run_name: qwen3vl4b_qlora
+runs_dir: ${VLG_RUNS}                 # adapters/checkpoints (outside git); defaults to ~/vlg-runs
+
+model:
+  family: qwen3_vl
+  name: Qwen/Qwen3-VL-4B-Instruct
+  load_in_4bit: true
+  min_pixels: 65536
+  max_pixels: 307200                  # 640x480 = native OCID resolution, ~300 visual tokens
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  # language-model projections only; the vision tower stays frozen
+  target_modules: '.*language_model.*\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)'
+
+training:
+  epochs: 1
+  max_steps: -1                       # optimizer steps; -1 = all epochs
+  batch_size: 1
+  grad_accum_steps: 8
+  lr: 1.0e-4
+  weight_decay: 0.01
+  warmup_steps: 20
+  max_grad_norm: 1.0
+  gradient_checkpointing: true
+  log_every: 10
+  eval_every: 50
+  early_stopping_patience: 4          # evaluations without val-loss improvement
+  min_delta: 0.0
+  max_train_samples: null
+  max_val_samples: 200                # fixed seeded subset of the val split for loss tracking
+  num_workers: 2
+
+evaluation:
+  batch_size: 4
+  max_new_tokens: 24

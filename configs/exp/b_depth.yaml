@@ -1,0 +1,7 @@
+# Phase 2, variant B: RGB overlay + fixed-range colour-coded depth image (same numbers), same
+# recipe and selection as variant A. Requires scripts/render_depth_images.py.
+base: a_rgb.yaml
+run_name: exp_b_depth
+
+model_input:
+  depth: colormap

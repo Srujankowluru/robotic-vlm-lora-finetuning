@@ -1,0 +1,8 @@
+# Phase 3 sweep, stage 4: up to 3 epochs at the current winner (rank 32, lr 1e-4, weight decay 0.01, input B).
+# Accuracy is checked every 250 steps; training stops after 2 checks with no improvement.
+# The cosine schedule covers the full 3 epochs, so this is not the 1-epoch schedule repeated.
+base: sweep_rank32_b.yaml
+run_name: exp_b_r32_ep3
+
+training:
+  epochs: 3

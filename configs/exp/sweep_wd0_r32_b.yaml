@@ -1,0 +1,7 @@
+# Phase 3 sweep, stage 3: weight decay 0 at the current winner (rank 32, lr 1e-4, input B).
+# Compare with exp_b_r32 (weight decay 0.01).
+base: sweep_rank32_b.yaml
+run_name: exp_b_r32_wd0
+
+training:
+  weight_decay: 0.0

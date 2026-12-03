@@ -1,0 +1,86 @@
+{
+  "per_split": {
+    "test": {
+      "frames": 900,
+      "questions": 3600,
+      "scene_groups": 12,
+      "per_task": {
+        "count": 444,
+        "extreme": 434,
+        "relative_lr": 421,
+        "relative_ab": 413,
+        "closest_center": 347,
+        "closest_corner": 446,
+        "neighbor": 423,
+        "depth_extreme": 309,
+        "depth_pair": 363
+      },
+      "selected_id_distribution": {
+        "1": 522,
+        "2": 526,
+        "3": 515,
+        "4": 409,
+        "5": 279,
+        "6": 71
+      },
+      "count_distribution": {
+        "3": 77,
+        "4": 117,
+        "5": 180,
+        "6": 70
+      },
+      "relation_distribution": {
+        "right": 236,
+        "above": 228,
+        "below": 185,
+        "left": 185
+      },
+      "n_candidates_distribution": {
+        "3": 379,
+        "4": 569,
+        "5": 985,
+        "6": 389
+      }
+    }
+  },
+  "skips": {
+    "test": {
+      "closest_center:ambiguous": 185,
+      "closest_corner:ambiguous": 391,
+      "count:small_instance": 7,
+      "depth_extreme:ambiguous": 787,
+      "depth_extreme:missing_depth": 23,
+      "depth_pair:ambiguous": 3125,
+      "depth_pair:missing_depth": 23,
+      "extreme:bottommost:ambiguous": 196,
+      "extreme:leftmost:ambiguous": 140,
+      "extreme:rightmost:ambiguous": 61,
+      "extreme:topmost:ambiguous": 93,
+      "neighbor:ambiguous": 596,
+      "neighbor:side_ambiguous": 447,
+      "relative_ab:ambiguous": 3278,
+      "relative_lr:ambiguous": 2050
+    }
+  },
+  "leakage_check": "passed: no scene group or qa_id appears in more than one split",
+  "config": {
+    "seed": 42,
+    "qa": {
+      "questions_per_frame": 4,
+      "min_answer_area": 300,
+      "min_count_area": 300,
+      "extreme_margin_px": 20,
+      "relation_margin_px": 40,
+      "closest_margin_px": 15,
+      "neighbor_min_offset_px": 20,
+      "neighbor_margin_px": 15,
+      "depth_margin_m": 0.03,
+      "depth_pair_margin_m": 0.05
+    },
+    "overlay": {
+      "outline_px": 2,
+      "tag_scale": 0.5,
+      "fill_alpha": 0.0
+    }
+  }
+}

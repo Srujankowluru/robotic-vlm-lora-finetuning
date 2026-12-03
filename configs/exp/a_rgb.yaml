@@ -1,0 +1,15 @@
+# Phase 2, variant A: RGB overlay only (the V2 input), retrained with the Phase 2/3 protocol:
+# checkpoint chosen by exact-match accuracy on the full validation split.
+base: ../qwen3vl_4b_qlora.yaml
+run_name: exp_a_rgb
+
+model_input:
+  depth: null
+
+training:
+  epochs: 1
+  select_metric: val_accuracy
+  accuracy_eval_every: 250            # full validation (1354 questions) at steps 0, 250, 500, end
+  max_accuracy_samples: null
+  eval_every: 50                      # 200-question loss subset, curve only
+  early_stopping_patience: 2          # accuracy evaluations without improvement

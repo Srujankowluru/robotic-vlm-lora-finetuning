@@ -1,0 +1,20 @@
+# Versions verified in this repo (Python 3.12.3, Ubuntu 24.04, NVIDIA driver 595.99 / CUDA 13.2).
+# PyTorch with CUDA 12.8 wheels (needed for Blackwell / sm_120 GPUs):
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+# Then: pip install -r requirements.txt && pip install --no-deps -e .
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.23.0
+peft==0.21.3
+accelerate==1.15.0
+bitsandbytes==0.50.2
+huggingface_hub==2.4.0
+tokenizers==0.23.3
+safetensors==0.8.0
+pillow==13.0.0
+numpy==2.5.4
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+matplotlib==3.11.2
+PyYAML==6.0.3
+pytest==9.2.0

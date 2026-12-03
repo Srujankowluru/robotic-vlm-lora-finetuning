@@ -1,0 +1,56 @@
+# OCID data pipeline. Paths with ~ or $VARS are expanded; relative paths are from the repo root.
+seed: 42
+
+data:
+  dataset: ocid
+  dataset_root: ${OCID_ROOT}              # set OCID_ROOT, e.g. export OCID_ROOT=~/datasets/ocid/OCID-dataset
+  work_dir: ${VLG_WORK}/ocid              # processed scenes, overlays, QA (outside git); VLG_WORK defaults below
+  metadata_dir: data/metadata             # small, version-controlled: splits, intrinsics, stats
+  depth_scale_m: 0.001                    # depth PNG is uint16 millimetres (documented; verified in docs/dataset.md)
+  # Label values that are not objects, checked on every sequence (docs/dataset.md):
+  # 0 = invalid pixels. On a table, 1 is the surround and 2 is the table plane.
+  # On the floor, 1 is the floor plane; 2 and above are objects (most floor sequences
+  # already contain one object in the first frame).
+  support_labels:
+    floor: [0, 1]
+    table: [0, 1, 2]
+  min_instance_area: 1                    # keep every labelled instance; tiny ones are filtered per question
+  touch_px: 2
+  min_objects_in_frame: 1                 # frames with zero objects (sequence start) are skipped
+
+splits:
+  fractions: {train: 0.7, val: 0.15, test: 0.15}
+  stratify_by: [subset, location]         # scene groups are shuffled inside each stratum
+
+geometry:
+  min_valid_pixels: 30
+  min_valid_fraction: 0.05
+  depth_min_m: 0.2
+  depth_max_m: 6.0
+  mad_k: 3.0
+  abs_floor_m: 0.01
+
+qa:
+  questions_per_frame: 4
+  min_answer_area: 300
+  min_count_area: 300
+  extreme_margin_px: 20
+  relation_margin_px: 40
+  closest_margin_px: 15
+  neighbor_min_offset_px: 20
+  neighbor_margin_px: 15
+  depth_margin_m: 0.03
+  depth_pair_margin_m: 0.05
+
+overlay:
+  outline_px: 2
+  tag_scale: 0.5
+  fill_alpha: 0.0
+
+# Second VLM input image for the depth-input experiment (Phase 2, variant B). The range is fixed
+# from the train split (object depths 0.62-1.40 m) and also covers val, test and YCB-Video.
+depth_image:
+  near_m: 0.5
+  far_m: 1.6
+  cmap: turbo
+  outline_rgb: [255, 255, 255]

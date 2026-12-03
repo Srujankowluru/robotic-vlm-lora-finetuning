@@ -1,0 +1,11 @@
+# YCB-Video (BOP'19 test subset) for cross-dataset evaluation only. Nothing here is used for training.
+# Inherits the Qwen3-VL model settings; only the dataset paths below are different.
+base: qwen3vl_4b_qlora.yaml
+
+data:
+  dataset: ycbv
+  dataset_root: ${YCBV_ROOT}              # e.g. export YCBV_ROOT=~/datasets/ycbv/ycbv
+  work_dir: ${VLG_WORK}/ycbv
+  support_labels:
+    table: [0]                            # label 0 = pixels with no annotated YCB object
+  min_visib_fract: 0.0                    # keep every annotated instance; tiny ones are filtered per question

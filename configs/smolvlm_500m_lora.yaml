@@ -1,0 +1,20 @@
+# Fallback: SmolVLM-500M-Instruct, bf16 base + LoRA on the text decoder.
+base: qwen3vl_4b_qlora.yaml
+run_name: smolvlm500m_lora
+
+model:
+  family: smolvlm
+  name: HuggingFaceTB/SmolVLM-500M-Instruct
+  load_in_4bit: false
+  image_longest_edge: 512
+
+lora:
+  target_modules: '.*text_model.*\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)'
+
+training:
+  batch_size: 4
+  grad_accum_steps: 2
+  gradient_checkpointing: false
+
+evaluation:
+  batch_size: 16

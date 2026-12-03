@@ -1,0 +1,7 @@
+# Phase 3 sweep, stage 2: learning rate 5e-5 at the stage-1 winner (rank 32, alpha 64, input B).
+# Compare with exp_b_r32 (lr 1e-4).
+base: sweep_rank32_b.yaml
+run_name: exp_b_r32_lr5e5
+
+training:
+  lr: 5.0e-5

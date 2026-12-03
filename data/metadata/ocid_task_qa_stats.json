@@ -1,0 +1,96 @@
+{
+  "per_split": {
+    "train": {
+      "frames": 1580,
+      "questions": 1784,
+      "scene_groups": 61,
+      "per_task": {
+        "refer_color": 784,
+        "grasp_region": 784,
+        "access_first": 216
+      },
+      "colour_distribution": {
+        "black": 100,
+        "blue": 150,
+        "brown": 61,
+        "gray": 45,
+        "green": 63,
+        "orange": 85,
+        "pink": 26,
+        "purple": 1,
+        "red": 62,
+        "white": 56,
+        "yellow": 135
+      }
+    },
+    "val": {
+      "frames": 360,
+      "questions": 476,
+      "scene_groups": 14,
+      "per_task": {
+        "refer_color": 210,
+        "grasp_region": 210,
+        "access_first": 56
+      },
+      "colour_distribution": {
+        "black": 67,
+        "blue": 13,
+        "brown": 19,
+        "gray": 2,
+        "green": 33,
+        "orange": 21,
+        "red": 22,
+        "white": 1,
+        "yellow": 32
+      }
+    },
+    "test": {
+      "frames": 360,
+      "questions": 476,
+      "scene_groups": 14,
+      "per_task": {
+        "refer_color": 206,
+        "grasp_region": 206,
+        "access_first": 64
+      },
+      "colour_distribution": {
+        "black": 50,
+        "blue": 32,
+        "brown": 19,
+        "gray": 14,
+        "green": 10,
+        "orange": 15,
+        "pink": 3,
+        "purple": 1,
+        "red": 17,
+        "white": 15,
+        "yellow": 30
+      }
+    }
+  },
+  "skips": {
+    "train": {
+      "access_first:no_blocker": 928,
+      "access_first:several_blockers": 29,
+      "frame:fewer_than_two_objects": 122,
+      "target:colour_not_unique": 10981,
+      "target:small": 1
+    },
+    "val": {
+      "access_first:no_blocker": 192,
+      "access_first:several_blockers": 16,
+      "frame:fewer_than_two_objects": 28,
+      "target:colour_not_unique": 2474,
+      "target:small": 14
+    },
+    "test": {
+      "access_first:no_blocker": 279,
+      "access_first:several_blockers": 12,
+      "frame:fewer_than_two_objects": 28,
+      "target:colour_not_unique": 2388,
+      "target:small": 1
+    }
+  },
+  "leakage_check": "passed: no scene group appears in more than one split",
+  "note": "questions only; no model has been trained or evaluated on these families"
+}

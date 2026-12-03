@@ -1,0 +1,41 @@
+{
+  "train": {
+    "scene_groups": 61,
+    "sequences": 122,
+    "frames_total": 1642,
+    "frames_with_objects": 1580,
+    "instances": 12287,
+    "frames_by_subset": {
+      "ARID10": 540,
+      "ARID20": 720,
+      "YCB10": 320
+    },
+    "instances_3d_success": 12287
+  },
+  "val": {
+    "scene_groups": 14,
+    "sequences": 28,
+    "frames_total": 374,
+    "frames_with_objects": 360,
+    "instances": 2780,
+    "frames_by_subset": {
+      "ARID10": 120,
+      "ARID20": 160,
+      "YCB10": 80
+    },
+    "instances_3d_success": 2780
+  },
+  "test": {
+    "scene_groups": 14,
+    "sequences": 28,
+    "frames_total": 374,
+    "frames_with_objects": 360,
+    "instances": 2780,
+    "frames_by_subset": {
+      "ARID10": 120,
+      "ARID20": 160,
+      "YCB10": 80
+    },
+    "instances_3d_success": 2780
+  }
+}

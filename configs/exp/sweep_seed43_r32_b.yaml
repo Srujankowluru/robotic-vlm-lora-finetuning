@@ -1,0 +1,8 @@
+# Phase 3 sweep, stage 5: second seed of the winner.
+# 3 epochs reached 0.9195 against 0.9114 for 1 epoch (diff +0.008, interval includes zero),
+# so the winner stays rank 32, lr 1e-4, weight decay 0.01, 1 epoch, input B, seed 42.
+base: sweep_rank32_b.yaml
+run_name: exp_b_r32_seed43
+
+training:
+  seed: 43

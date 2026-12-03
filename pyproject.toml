@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vlg"
+version = "2.0.0.dev0"
+description = "Real-world vision-language grounding for robotic manipulation (OCID, RGB-D, QLoRA)"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+markers = [
+    "ocid: needs the OCID dataset on disk (skipped otherwise)",
+    "gpu: needs a CUDA GPU and cached model weights (skipped otherwise)",
+]
