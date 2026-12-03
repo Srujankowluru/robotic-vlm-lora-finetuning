@@ -1,0 +1,71 @@
+{
+  "fit_split": "train",
+  "chosen_params": {
+    "min_area_px": 100,
+    "full_area_px": 600,
+    "max_iqr_m": 0.12
+  },
+  "fit_auroc": 0.7523636229684987,
+  "bad_estimate_mm": 10.0,
+  "eval": {
+    "val": {
+      "n": 2725,
+      "median_error_mm": 3.1181942388009816,
+      "p90_error_mm": 13.24337876611909,
+      "share_error_above_10mm": 0.14422018348623852,
+      "auroc_low_reliability_flags_bad_estimate": 0.7813701613571986,
+      "by_reliability_quartile": {
+        "Q1": {
+          "n": 664,
+          "median_error_mm": 6.661453219019842,
+          "share_error_above": 0.3072289156626506
+        },
+        "Q2": {
+          "n": 692,
+          "median_error_mm": 3.8517622242063725,
+          "share_error_above": 0.17341040462427745
+        },
+        "Q3": {
+          "n": 661,
+          "median_error_mm": 2.6593757597689596,
+          "share_error_above": 0.1043872919818457
+        },
+        "Q4": {
+          "n": 708,
+          "median_error_mm": 1.8772041448744847,
+          "share_error_above": 0.0
+        }
+      }
+    },
+    "test": {
+      "n": 2780,
+      "median_error_mm": 3.7682264292837284,
+      "p90_error_mm": 15.69192267137758,
+      "share_error_above_10mm": 0.2143884892086331,
+      "auroc_low_reliability_flags_bad_estimate": 0.7640812068244954,
+      "by_reliability_quartile": {
+        "Q1": {
+          "n": 692,
+          "median_error_mm": 9.595764060624754,
+          "share_error_above": 0.4884393063583815
+        },
+        "Q2": {
+          "n": 685,
+          "median_error_mm": 4.484071342286748,
+          "share_error_above": 0.19124087591240876
+        },
+        "Q3": {
+          "n": 706,
+          "median_error_mm": 2.9613965390332977,
+          "share_error_above": 0.1048158640226629
+        },
+        "Q4": {
+          "n": 697,
+          "median_error_mm": 1.922364446127561,
+          "share_error_above": 0.07604017216642754
+        }
+      }
+    }
+  },
+  "note": "Reference is the mean of the object's own cloud points. Thresholds are fixed on the fit split only."
+}

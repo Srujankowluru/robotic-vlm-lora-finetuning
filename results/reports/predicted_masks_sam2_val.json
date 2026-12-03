@@ -1,0 +1,222 @@
+{
+  "split": "val",
+  "qa_file": "val",
+  "proposer": "sam2",
+  "iou_threshold": 0.5,
+  "frames": 360,
+  "overlay_dir_suffix": "_sam2",
+  "qa_predmask_stem": "val_predmask_sam2",
+  "segmentation": {
+    "frames": 360,
+    "gold_objects": 2780,
+    "pred_objects": 2714,
+    "matched": 1907,
+    "recall": 0.6859712230215828,
+    "precision": 0.7026529108327192,
+    "f1": 0.6942118674918092,
+    "mean_matched_iou": 0.878538447754824,
+    "frames_all_matched": 0.28055555555555556,
+    "merged_predictions": 12,
+    "split_gold_objects": 280
+  },
+  "segmentation_by_clutter": {
+    "ARID10:1-3 objects": {
+      "frames": 36,
+      "gold_objects": 72,
+      "pred_objects": 74,
+      "matched": 57,
+      "recall": 0.7916666666666666,
+      "precision": 0.7702702702702703,
+      "f1": 0.7808219178082192,
+      "mean_matched_iou": 0.8870928788361275,
+      "frames_all_matched": 0.6666666666666666,
+      "merged_predictions": 0,
+      "split_gold_objects": 1
+    },
+    "ARID10:4-6 objects": {
+      "frames": 36,
+      "gold_objects": 180,
+      "pred_objects": 167,
+      "matched": 145,
+      "recall": 0.8055555555555556,
+      "precision": 0.8682634730538922,
+      "f1": 0.8357348703170029,
+      "mean_matched_iou": 0.8786991592206819,
+      "frames_all_matched": 0.4166666666666667,
+      "merged_predictions": 0,
+      "split_gold_objects": 9
+    },
+    "ARID10:7+ objects": {
+      "frames": 48,
+      "gold_objects": 408,
+      "pred_objects": 414,
+      "matched": 339,
+      "recall": 0.8308823529411765,
+      "precision": 0.8188405797101449,
+      "f1": 0.8248175182481752,
+      "mean_matched_iou": 0.8715268901711084,
+      "frames_all_matched": 0.3333333333333333,
+      "merged_predictions": 0,
+      "split_gold_objects": 47
+    },
+    "ARID20:free(1-9)": {
+      "frames": 72,
+      "gold_objects": 360,
+      "pred_objects": 475,
+      "matched": 287,
+      "recall": 0.7972222222222223,
+      "precision": 0.6042105263157894,
+      "f1": 0.6874251497005988,
+      "mean_matched_iou": 0.8923100578209889,
+      "frames_all_matched": 0.4166666666666667,
+      "merged_predictions": 0,
+      "split_gold_objects": 46
+    },
+    "ARID20:stacked(17-20)": {
+      "frames": 32,
+      "gold_objects": 592,
+      "pred_objects": 485,
+      "matched": 331,
+      "recall": 0.5591216216216216,
+      "precision": 0.6824742268041237,
+      "f1": 0.6146703806870937,
+      "mean_matched_iou": 0.8606698732714515,
+      "frames_all_matched": 0.0,
+      "merged_predictions": 10,
+      "split_gold_objects": 68
+    },
+    "ARID20:touching(10-16)": {
+      "frames": 56,
+      "gold_objects": 728,
+      "pred_objects": 732,
+      "matched": 480,
+      "recall": 0.6593406593406593,
+      "precision": 0.6557377049180327,
+      "f1": 0.6575342465753424,
+      "mean_matched_iou": 0.8735907284505917,
+      "frames_all_matched": 0.0,
+      "merged_predictions": 1,
+      "split_gold_objects": 79
+    },
+    "YCB10:1-3 objects": {
+      "frames": 24,
+      "gold_objects": 48,
+      "pred_objects": 55,
+      "matched": 35,
+      "recall": 0.7291666666666666,
+      "precision": 0.6363636363636364,
+      "f1": 0.6796116504854369,
+      "mean_matched_iou": 0.9295994033316144,
+      "frames_all_matched": 0.625,
+      "merged_predictions": 0,
+      "split_gold_objects": 4
+    },
+    "YCB10:4-6 objects": {
+      "frames": 24,
+      "gold_objects": 120,
+      "pred_objects": 98,
+      "matched": 69,
+      "recall": 0.575,
+      "precision": 0.7040816326530612,
+      "f1": 0.6330275229357798,
+      "mean_matched_iou": 0.9016170201941576,
+      "frames_all_matched": 0.041666666666666664,
+      "merged_predictions": 1,
+      "split_gold_objects": 9
+    },
+    "YCB10:7+ objects": {
+      "frames": 32,
+      "gold_objects": 272,
+      "pred_objects": 214,
+      "matched": 164,
+      "recall": 0.6029411764705882,
+      "precision": 0.7663551401869159,
+      "f1": 0.6748971193415637,
+      "mean_matched_iou": 0.8957543543050234,
+      "frames_all_matched": 0.0,
+      "merged_predictions": 0,
+      "split_gold_objects": 17
+    }
+  },
+  "answerable_questions": {
+    "overall": 0.705317577548006,
+    "n": 1354,
+    "by_task": {
+      "closest_center": {
+        "n": 117,
+        "answerable": 0.8205128205128205
+      },
+      "closest_corner": {
+        "n": 171,
+        "answerable": 0.7602339181286549
+      },
+      "count": {
+        "n": 201,
+        "answerable": 1.0
+      },
+      "depth_extreme": {
+        "n": 114,
+        "answerable": 0.8070175438596491
+      },
+      "depth_pair": {
+        "n": 151,
+        "answerable": 0.5231788079470199
+      },
+      "extreme": {
+        "n": 156,
+        "answerable": 0.7884615384615384
+      },
+      "neighbor": {
+        "n": 148,
+        "answerable": 0.5540540540540541
+      },
+      "relative_ab": {
+        "n": 147,
+        "answerable": 0.4557823129251701
+      },
+      "relative_lr": {
+        "n": 149,
+        "answerable": 0.5704697986577181
+      }
+    }
+  },
+  "timing": {
+    "wall_s": 1096.3334081809999,
+    "propose_s_total": 1048.8908771030083,
+    "propose_s_mean": 2.9135857697305787,
+    "propose_s_median": 2.7979199134997543,
+    "frames_per_s": 0.32836726247109455
+  },
+  "missed_objects": 873,
+  "merge_rate_among_preds": 0.004421518054532056,
+  "proposer_config": {
+    "proposer": "sam2",
+    "checkpoint": "facebook/sam2.1-hiera-tiny",
+    "device": 0,
+    "points_per_batch": 64,
+    "pred_iou_thresh": 0.88,
+    "stability_score_thresh": 0.95,
+    "crops_n_layers": 0,
+    "seed": 0,
+    "min_height_m": 0.008,
+    "min_above_fraction": 0.6,
+    "plane": {
+      "min_height_m": 0.008,
+      "max_height_m": 0.4,
+      "plane_tol_m": 0.015,
+      "min_area_px": 150,
+      "max_area_fraction": 0.25,
+      "seed": 0
+    }
+  },
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.17.0-1033-oem-x86_64-with-glibc2.39",
+    "torch": "2.11.0+cu128",
+    "torch_cuda": "12.8",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA RTX PRO 2000 Blackwell Generation Laptop GPU",
+    "transformers": "5.23.0"
+  },
+  "note": "Masks come from the proposer, matched one-to-one to OCID labels by IoU. 'answerable' is an upper bound on predicted-mask accuracy; it is not a model score. Validation-only comparisons must not be generalized beyond this split."
+}
